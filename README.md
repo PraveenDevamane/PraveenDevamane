@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Hi, I'm Praveen Devamane!
 
-<!--
-**PraveenDevamane/PraveenDevamane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- ⚡ AI enthusiast familiar with neural networks and deep learning
+- 📊 Skilled in Python, R, and data visualization
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- 💻 Languages: Dart, Java, C++, Python
+- 📱 Flutter App Developer
+- 🌐 Web: HTML, CSS, JavaScript
+- 🤖 Beginner Neural Networks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- **ActiPlanner** – Your weekly planning and productivity companion.
+
+
+## 📫 How to reach me
+- 📧 Email: praveendevamane034@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/praveen-devamane-70a0732b1/
+
+Thanks for visiting!
