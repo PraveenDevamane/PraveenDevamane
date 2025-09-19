@@ -11,6 +11,9 @@
 
 ## 🚀 Projects
 - **ActiPlanner** – Your weekly planning and productivity companion.
+- **CarPriceAI** - A machineLearning model that predict the car price on given user inputs.
+- **Cat Detector** - A model that trained to detect cat picture.
+- **DNS Prefetcher** - efficient ideas to reduce DNS fetching time in large, distributed companies.
 
 
 ## 📫 How to reach me
